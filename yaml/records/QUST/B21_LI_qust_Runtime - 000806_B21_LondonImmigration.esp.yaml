@@ -1,0 +1,21 @@
+form_id: "000806"
+form_version: 131
+eid: B21_LI_qust_Runtime
+fields:
+- VirtualMachineAdapter:
+    kind: vmad
+    size: 0
+    Version: 6
+    Object Format: 2
+    Scripts:
+    - ScriptName: B21_LI_Runtime
+      Properties: []
+    semantic_type: QUST
+- Name: London Runtime
+- General:
+    Flags:
+    - StartGameEnabled
+    - StartsEnabled
+    Priority: 20
+- Marker: true
+- NextAliasID: 0

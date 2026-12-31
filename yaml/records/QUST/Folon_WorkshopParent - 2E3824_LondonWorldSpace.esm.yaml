@@ -1,0 +1,421 @@
+form_id: "2E3824:LondonWorldSpace.esm"
+form_version: 131
+version2: 4
+eid: Folon_WorkshopParent
+fields:
+- Name: Workshop Parent Quest
+- General:
+    Flags:
+      - StartGameEnabled
+      - StartsEnabled
+      - RunOnce
+    Priority: 41
+    UnknownByte3: 0
+    DelayTime: 0
+    Type: None
+    UnknownByte6: 0
+    UnknownByte7: 0
+    UnknownByte8: 0
+- Global:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "1A02D8"
+- Marker: true
+- INDX:
+    StageIndex: 1
+    Flags: []
+    Unknown: 0
+- StageFlags: []
+- Note: Jeeves Intro
+- INDX:
+    StageIndex: 2
+    Flags: []
+    Unknown: 0
+- StageFlags: []
+- Note: Whittaker Intro
+- INDX:
+    StageIndex: 10
+    Flags:
+      - RunOnStart
+    Unknown: 44
+- StageFlags: []
+- Note: Initialize workshops
+- INDX:
+    StageIndex: 20
+    Flags: []
+    Unknown: 116
+- StageFlags: []
+- Note: Initialize workshops DONE
+- NextAliasID: 87
+- ALST: 76
+- ALID: CurrentWorkshop
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 76
+- VoiceTypes: null
+- ALED: true
+- ALST: 42
+- ALID: WorkshopCenterMarker
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 42
+- VoiceTypes: null
+- ALED: true
+- ALCS: 44
+- MaxInitialFillCount: 0
+- ALST: 44
+- ALID: CaravanActors
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 44
+- VoiceTypes: null
+- ALED: true
+- ALCS: 83
+- MaxInitialFillCount: 0
+- ALST: 83
+- ALID: CaravanActorsRename
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 83
+- VoiceTypes: null
+- ALED: true
+- ALCS: 52
+- MaxInitialFillCount: 0
+- ALST: 52
+- ALID: CaravanBrahmin
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 52
+- VoiceTypes: null
+- ALED: true
+- ALCS: 53
+- MaxInitialFillCount: 0
+- ALST: 53
+- ALID: CaravanGuards
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 53
+- VoiceTypes: null
+- ALED: true
+- ALST: 41
+- ALID: WorkshopRadio
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 41
+- VoiceTypes: null
+- ALED: true
+- ALST: 55
+- ALID: WorkshopRecruitNoble
+- FNAM:
+    - Optional
+    - AllowDisabled
+- Reference:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "34EC6D"
+- VoiceTypes: null
+- ALED: true
+- ALST: 58
+- ALID: WorkshopDialogue
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 58
+- VoiceTypes: null
+- ALED: true
+- ALCS: 62
+- MaxInitialFillCount: 0
+- ALST: 62
+- ALID: Workshops
+- FNAM:
+    - Optional
+    - AllowReuseInQuest
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 62
+- VoiceTypes: null
+- ALED: true
+- ALST: 63
+- ALID: MessageRefAlias
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 63
+- VoiceTypes: null
+- ALED: true
+- ALLS: 64
+- ALID: MessageLocationAlias
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 64
+- ALED: true
+- ALST: 65
+- ALID: WorkshopActorApply
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+    - CanApplyDataToNonAliasedRefs
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 65
+- CombatOverridePackageList:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "069549"
+- VoiceTypes: null
+- ALED: true
+- ALST: 66
+- ALID: WorkshopRecruitBrotherMithras
+- FNAM:
+    - Optional
+    - AllowDead
+    - AllowDisabled
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "29EC38"
+- VoiceTypes: null
+- ALED: true
+- ALST: 67
+- ALID: WorkshopVendorArmor
+- FNAM:
+    - Optional
+    - Protected
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "2E87EE"
+- VoiceTypes: null
+- ALED: true
+- ALST: 68
+- ALID: WorkshopVendorWeapons
+- FNAM:
+    - Optional
+    - Protected
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "32220F"
+- VoiceTypes: null
+- ALED: true
+- ALST: 74
+- ALID: WorkshopVendorBar
+- FNAM:
+    - Optional
+    - Protected
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "32220C"
+- VoiceTypes: null
+- ALED: true
+- ALST: 73
+- ALID: WorkshopVendorDoctor
+- FNAM:
+    - Optional
+    - Protected
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "2E87F0"
+- VoiceTypes: null
+- ALED: true
+- ALST: 81
+- ALID: BrahminVendor
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 81
+- VoiceTypes: null
+- ALED: true
+- ALST: 77
+- ALID: Whittaker
+- FNAM:
+    - Optional
+    - AllowDisabled
+    - Protected
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "307236"
+- VoiceTypes: null
+- ALED: true
+- ALST: 70
+- ALID: WorkshopNewSettler
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 70
+- VoiceTypes: null
+- ALED: true
+- ALST: 71
+- ALID: WorkshopSpokesmanAfterRaiderAttack
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 71
+- VoiceTypes: null
+- ALED: true
+- ALST: 75
+- ALID: dogmeat
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "0289E4"
+- ALEA: 5
+- VoiceTypes: null
+- ALED: true
+- ALST: 82
+- ALID: Companion
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "0289E4"
+- ALEA: 0
+- VoiceTypes: null
+- ALED: true
+- ALST: 78
+- ALID: PlayerCommentTarget
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 78
+- VoiceTypes: null
+- ALED: true
+- ALST: 79
+- ALID: MQ206ReflectorPlatform
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "0B1752"
+- ALEA: 13
+- VoiceTypes: null
+- ALED: true
+- ALCS: 80
+- MaxInitialFillCount: 0
+- ALST: 80
+- ALID: TradeCaravanWorkshops
+- FNAM:
+    - Optional
+    - ExternalAliasLinked
+- ALEQ:
+    reference:
+      plugin: Fallout4.esm
+      object_id: "02058E"
+- ALEA: 80
+- VoiceTypes: null
+- ALED: true
+- ALST: 84
+- ALID: MrEdinburgh
+- FNAM:
+    - Optional
+    - AllowDead
+    - AllowDisabled
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "2E87EC"
+- VoiceTypes: null
+- ALED: true
+- ALST: 85
+- ALID: ReMantaManRR
+- FNAM:
+    - Optional
+    - AllowDead
+    - AllowDisabled
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "322213"
+- VoiceTypes: null
+- ALED: true
+- ALST: 86
+- ALID: WorkshopJeeves
+- FNAM:
+    - Optional
+    - AllowDead
+    - AllowDisabled
+- Actor:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: "322202"
+- VoiceTypes: null
+- ALED: true

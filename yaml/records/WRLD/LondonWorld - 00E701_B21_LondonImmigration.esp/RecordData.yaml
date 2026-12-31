@@ -1,0 +1,112 @@
+form_id: 00E701:LondonWorldSpace.esm
+form_version: 131
+version2: 7
+eid: LondonWorld
+fields:
+- Name: London
+- Location:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: 2A5EB4
+- Water:
+    reference:
+      plugin: LondonWorldSpace.esm
+      object_id: 25C534
+- LODWater:
+    reference:
+      plugin: Fallout4.esm
+      object_id: 102D5A
+- LODWaterHeight: 0
+- LandData:
+    DefaultLandHeight: 6500
+    DefaultWaterHeight: 4850
+- MapImage: Interface\Pip-Boy\LondonWorld.DDS
+- WorldMapData:
+    UsableDimensionsX: 0
+    UsableDimensionsY: 0
+    CellCoordinatesNWCellX: -30
+    CellCoordinatesNWCellY: 30
+    CellCoordinatesSECellX: 30
+    CellCoordinatesSECellY: -30
+- WorldMapOffsetData:
+    WorldMapScale: 1
+    CellXOffset: 0
+    CellYOffset: 0
+    CellZOffset: 0
+- DistantLODMultiplier: 1
+- DATA: []
+- Min:
+    X: -262144
+    Y: -262144
+- Max:
+    X: 262144
+    Y: 262144
+TopCell:
+  form_id: 01490A:LondonWorldSpace.esm
+  flags: "00040400"
+  form_version: 131
+  fields:
+  - Flags:
+      - HasWater
+  - Grid:
+      X: 0
+      Y: 0
+      LandFlags: []
+      UnknownByte4: 81
+      UnknownByte5: 253
+      UnknownByte6: 26
+  - LightingTemplate: null
+  - WaterHeight: 3.4028234663852886e+38
+  Persistent:
+  - form_id: "000802"
+    flags: "00000400"
+    form_version: 131
+    fields:
+    - Base:
+        reference:
+          plugin: B21_LondonImmigration.esp
+          object_id: "000801"
+    - TeleportDestination:
+        Door:
+          reference:
+            plugin: B21_LondonImmigration.esp
+            object_id: "000804"
+        PositionX: -94330.7822265625
+        PositionY: 93674.68017578125
+        PositionZ: 7884.5830078125
+        RotationX: 0.0
+        RotationY: 0.0
+        RotationZ: -0.7286903510687733
+        Flags: []
+    - DATA:
+        PositionRotationPositionX: 11458.38
+        PositionRotationPositionY: -26727.19
+        PositionRotationPositionZ: 4940.0
+        PositionRotationRotationX: 0.0
+        PositionRotationRotationY: 0.0
+        PositionRotationRotationZ: 4.62512
+    signature: REFR
+  - form_id: "000803"
+    flags: "00000400"
+    form_version: 131
+    fields:
+    - Base:
+        reference:
+          plugin: Fallout4.esm
+          object_id: "000010"
+    - MapMarkers:
+      - MapMarkerData: true
+        MapFlags:
+        - CanTravelTo
+        Name: Vertibird
+        TNAM:
+          Type: Airfield
+          UnknownByte2: 0
+    - DATA:
+        PositionRotationPositionX: 11869.0
+        PositionRotationPositionY: -26942.0
+        PositionRotationPositionZ: 4990.0
+        PositionRotationRotationX: 0.0
+        PositionRotationRotationY: 0.0
+        PositionRotationRotationZ: 4.62512
+    signature: REFR

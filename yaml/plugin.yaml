@@ -1,0 +1,22 @@
+format_version: 1
+plugin: B21_LondonImmigration.esp
+game: fo4
+header_size: 24
+header:
+  version: 1.0
+  num_records: 0
+  next_object_id: "000807"
+  author: B21
+  description: "London Immigration: runtime companion for BACUP Fallout: London"
+  masters:
+  - Fallout4.esm
+  - LondonWorldSpace.esm
+  master_sizes:
+  - 0
+  - 0
+  overridden_forms: []
+  version_control: 0
+  flags:
+  - LightPlugin
+  extra_subrecords: []
+  form_version: 131
